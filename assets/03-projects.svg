@@ -1,0 +1,82 @@
+<svg width="800" height="218" viewBox="0 0 800 218" fill="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <defs>
+    <pattern id="scanlines_projects" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" fill-opacity="0.28"/>
+    </pattern>
+    <radialGradient id="crtGlow_projects" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#193322"/>
+      <stop offset="75%" stop-color="#0d1a12"/>
+      <stop offset="100%" stop-color="#060c08"/>
+    </radialGradient>
+    <linearGradient id="sweepGrad_projects" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4ade80" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#4ade80" stop-opacity="0.22"/>
+      <stop offset="85%" stop-color="#86efac" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#4ade80" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="phosphor_projects" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="1.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="clip_projects">
+      <rect x="26" y="22" width="748" height="174" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <!-- Compact Brown Wooden Frame -->
+  <rect x="4" y="4" width="792" height="210" rx="22" fill="#6b442a" stroke="#3d2414" stroke-width="4"/>
+  <rect x="11" y="11" width="778" height="196" rx="17" fill="#593720" stroke="#7d5235" stroke-width="1.5"/>
+
+  <!-- Dark Bezel -->
+  <rect x="19" y="16" width="762" height="186" rx="18" fill="#1c1917" stroke="#2e2925" stroke-width="2"/>
+
+  <!-- CRT Screen -->
+  <g clip-path="url(#clip_projects)">
+    <rect x="26" y="22" width="748" height="174" fill="url(#crtGlow_projects)"/>
+
+    <!-- Header -->
+    <text x="48" y="48" fill="#4ade80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" letter-spacing="2.2" filter="url(#phosphor_projects)">PROJECTS // PINNED REPOSITORIES</text>
+    <text x="752" y="48" text-anchor="end" fill="#86efac" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4" opacity="0.85">PRIMARY LANGUAGE</text>
+    <line x1="48" y1="57" x2="752" y2="57" stroke="#22c55e" stroke-opacity="0.25" stroke-width="1"/>
+
+    
+    
+        <g transform="translate(48, 86)">
+          <text x="0" y="0" fill="#4ade80" font-family="ui-monospace, monospace" font-size="14" font-weight="700">01. biomark</text>
+          <text x="275" y="0" fill="#86efac" font-family="ui-monospace, monospace" font-size="12.5" opacity="0.8">Pinned repository</text>
+          <text x="704" y="0" text-anchor="end" fill="#4ade80" font-family="ui-monospace, monospace" font-size="13" font-weight="700">[TypeScript]</text>
+        </g>
+        
+        <g transform="translate(48, 119)">
+          <text x="0" y="0" fill="#4ade80" font-family="ui-monospace, monospace" font-size="14" font-weight="700">02. human</text>
+          <text x="275" y="0" fill="#86efac" font-family="ui-monospace, monospace" font-size="12.5" opacity="0.8">Pinned repository</text>
+          <text x="704" y="0" text-anchor="end" fill="#4ade80" font-family="ui-monospace, monospace" font-size="13" font-weight="700">[TypeScript]</text>
+        </g>
+        
+        <g transform="translate(48, 152)">
+          <text x="0" y="0" fill="#4ade80" font-family="ui-monospace, monospace" font-size="14" font-weight="700">03. sketch-to-blender-mcp</text>
+          <text x="275" y="0" fill="#86efac" font-family="ui-monospace, monospace" font-size="12.5" opacity="0.8">Pinned repository</text>
+          <text x="704" y="0" text-anchor="end" fill="#4ade80" font-family="ui-monospace, monospace" font-size="13" font-weight="700">[Python]</text>
+        </g>
+        
+        <g transform="translate(48, 185)">
+          <text x="0" y="0" fill="#4ade80" font-family="ui-monospace, monospace" font-size="14" font-weight="700">04. rag</text>
+          <text x="275" y="0" fill="#86efac" font-family="ui-monospace, monospace" font-size="12.5" opacity="0.8">Pinned repository</text>
+          <text x="704" y="0" text-anchor="end" fill="#4ade80" font-family="ui-monospace, monospace" font-size="13" font-weight="700">[Python]</text>
+        </g>
+        
+    
+
+    
+    <g>
+      <rect x="26" y="-2" width="748" height="24" fill="url(#sweepGrad_projects)"/>
+      <line x1="26" y1="19" x2="774" y2="19" stroke="#86efac" stroke-width="1.4" stroke-opacity="0.65"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="0 202" dur="4.2s" repeatCount="indefinite"/>
+    </g>
+    <rect x="26" y="22" width="748" height="174" fill="url(#scanlines_projects)"/>
+  </g>
+</svg>
