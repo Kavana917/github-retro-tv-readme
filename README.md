@@ -62,3 +62,19 @@ Replace the contents of your `<your-username>/README.md` with:
 <img src="./assets/05-tools.svg" alt="Tools and Stack" width="88%" />
 
 </div>
+```
+
+---
+
+<div align="center">
+
+### 📺 Like This Retro CRT Profile?
+
+If you end up using or liking this template on your GitHub profile, give this repo a **⭐ Star** and **[Use this template](https://github.com/Kavana917/github-retro-tv-readme/generate)** to build yours in 2 minutes!
+
+[![Star on GitHub](https://img.shields.io/github/stars/Kavana917/github-retro-tv-readme?style=for-the-badge&logo=github&label=Star%20This%20Repo&color=4ade80)](https://github.com/Kavana917/github-retro-tv-readme)
+[![Use This Template](https://img.shields.io/badge/Use_This_Template-2ea44f?style=for-the-badge&logo=github)](https://github.com/Kavana917/github-retro-tv-readme/generate)
+
+<sub>Built with 💚 by <a href="https://github.com/Kavana917">@Kavana917</a> · Feel free to fork, customize, or open an issue for new CRT widgets!</sub>
+
+</div>
